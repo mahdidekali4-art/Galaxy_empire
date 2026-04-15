@@ -1,0 +1,85 @@
+{
+  "1067106194583474206": {
+    "wallet": 6507,
+    "bank": 0,
+    "xp": 320,
+    "level": 2,
+    "inventory": [
+      "protection_shield"
+    ],
+    "equipped": {
+      "ship": null,
+      "shield": null,
+      "weapon": null,
+      "drill": null
+    },
+    "cooldowns": {
+      "daily": 1776105485206,
+      "explore": 1775740727196,
+      "mine": 1776184636790,
+      "work": 1776190461753
+    },
+    "lastInterestUpdate": 1775755917069,
+    "dailyStreak": 0,
+    "lastDailyClaim": 0,
+    "activeEffects": [],
+    "maxInventory": 10
+  },
+  "1193905177011421315": {
+    "wallet": 2252,
+    "bank": 0,
+    "xp": 360,
+    "level": 1,
+    "inventory": [],
+    "equipped": {
+      "ship": null,
+      "shield": null,
+      "weapon": null,
+      "drill": null
+    },
+    "cooldowns": {
+      "mine": 1776185699972,
+      "work": 1776190672782,
+      "daily": 1775760172623
+    },
+    "lastInterestUpdate": 1775760156684,
+    "dailyStreak": 0,
+    "lastDailyClaim": 0,
+    "activeEffects": [],
+    "maxInventory": 10
+  },
+  "654347292098166815": {
+    "wallet": 280,
+    "bank": 0,
+    "xp": 50,
+    "level": 1,
+    "inventory": [],
+    "equipped": {
+      "ship": null,
+      "shield": null,
+      "weapon": null,
+      "drill": null
+    },
+    "cooldowns": {
+      "work": 1776172539507
+    },
+    "lastInterestUpdate": 1776172539507
+  },
+  "960961256322383892": {
+    "wallet": 236,
+    "bank": 0,
+    "xp": 80,
+    "level": 1,
+    "inventory": [],
+    "equipped": {
+      "ship": null,
+      "shield": null,
+      "weapon": null,
+      "drill": null
+    },
+    "cooldowns": {
+      "mine": 1776172658964
+    },
+    "lastInterestUpdate": 1776172658964
+  }
+}
